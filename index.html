@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Raghad Alshaye | Portfolio</title>
+<meta name="claude:search" content="Bilingual Arabic and English portfolio of an accountant specialising in financial reporting, Power BI and Excel dashboards, data analysis, VAT and internal audit. Styled like a financial report with a spreadsheet-grid hero, bento skill cards, a ledger-style experience timeline and interactive sample report pages for revenue, contracts, VAT, inventory and receivables reconciliation. Tiffany turquoise, navy and grey palette.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+:root{--bg:#eef4f5;--card:#fff;--text:#0f2438;--muted:#5a6c79;--accent:#07827e;--tiff:#0abab5;--navy:#12304f;--soft:#d9f1f0;--line:#d5e0e4;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#09131e;--card:#0f2233;--text:#e8f1f4;--muted:#93a8b6;--accent:#5fd6cf;--tiff:#2fd0c7;--navy:#7fa0c4;--soft:#12303e;--line:#1f374a}}
+:root[data-theme="dark"]{--bg:#09131e;--card:#0f2233;--text:#e8f1f4;--muted:#93a8b6;--accent:#5fd6cf;--tiff:#2fd0c7;--navy:#7fa0c4;--soft:#12303e;--line:#1f374a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"Somar Sans","Somar","Tajawal","Inter",system-ui,sans-serif;line-height:1.7}
+html[lang="en"] body{font-family:"Somar Sans","Somar","Inter","Tajawal",system-ui,sans-serif}
+html[lang="ar"] .en,html[lang="en"] .ar{display:none!important}
+button,input{font-family:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{width:44px;height:44px;border-radius:14px;background:var(--navy);color:var(--bg);display:grid;place-items:center;font-weight:800;letter-spacing:1px;direction:ltr}
+.lang{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:7px 18px;font-size:.95rem;cursor:pointer}
+.hero{position:relative;padding:34px 0 26px}
+.hero::before{content:"";position:absolute;inset:0 -20px;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:linear-gradient(#000 35%,transparent);mask-image:linear-gradient(#000 35%,transparent);z-index:-1}
+.hero::after{content:"";position:absolute;width:210px;height:210px;border-radius:50%;background:radial-gradient(circle,var(--tiff),transparent 68%);opacity:.22;inset-inline-end:-40px;top:-20px;z-index:-1}
+.badge{display:inline-block;color:var(--accent);background:var(--soft);border-radius:999px;padding:3px 16px;font-size:.88rem;font-weight:500}
+h1{font-size:clamp(2.6rem,12vw,4.6rem);margin:14px 0 4px;line-height:1.1;font-weight:800;letter-spacing:-.5px}
+h1 em{font-style:normal;color:var(--accent)}
+.role{color:var(--muted);font-size:1.08rem;margin:0 0 14px}
+.fx{display:inline-flex;align-items:center;gap:10px;direction:ltr;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 14px 6px 8px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.85rem;color:var(--muted);margin-bottom:16px;max-width:100%;overflow:hidden}
+.fx b{background:var(--navy);color:var(--bg);border-radius:6px;padding:0 8px;font-style:italic}
+.fx code{color:var(--accent);white-space:nowrap}
+.sum{max-width:640px;margin:0 0 20px}
+.cta{display:flex;gap:10px;flex-wrap:wrap}
+.cta a{padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:600}
+.cta .p{background:var(--accent);color:var(--card)}
+.cta .s{border:1px solid var(--line);color:var(--text);background:var(--card)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.stat b{display:block;font-size:1.7rem;line-height:1.3;color:var(--accent);direction:ltr;text-align:start;font-weight:800}
+.stat b.sm{font-size:1.15rem;padding:7px 0}
+.stat span{font-size:.86rem;color:var(--muted)}
+section{padding:34px 0;border-top:1px solid var(--line)}
+.hd{display:flex;align-items:baseline;gap:12px;margin-bottom:6px}
+.no{font-size:.85rem;color:var(--tiff);font-weight:700;border:1px solid var(--tiff);border-radius:8px;padding:0 8px;direction:ltr}
+h2{font-size:1.6rem;margin:0;font-weight:800}
+.lead{color:var(--muted);margin:6px 0 18px;max-width:680px}
+.bento{display:grid;grid-template-columns:1fr;gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;position:relative;overflow:hidden}
+.card h3{margin:6px 0;font-size:1.08rem}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.ico{width:40px;height:40px;border-radius:12px;background:var(--soft);display:grid;place-items:center;font-size:1.3rem}
+.card.dark{background:var(--navy);border-color:var(--navy);color:#fff}
+.card.dark p{color:#c6d6e6}.card.dark .ico{background:rgba(255,255,255,.12)}
+.spark{position:absolute;inset-inline-end:10px;bottom:6px;width:46%;max-width:210px;opacity:.9}
+@media(min-width:760px){.bento{grid-template-columns:repeat(3,1fr)}.bento .wide{grid-column:span 2}.stats{grid-template-columns:repeat(4,1fr)}}
+
+/* dashboard canvas */
+.dash{--d-bg:#0a1a2b;--d-card:#10283f;--d-line:#1d3a56;--d-text:#e8f1f4;--d-mut:#8fa6b8;--d-t:#3fd8cf;--d-n:#6c8fb8;--d-g:#8a99a6;--d-neg:#f0857a;background:var(--d-bg);color:var(--d-text);border-radius:20px;padding:14px;border:1px solid var(--d-line);box-shadow:0 20px 50px -25px rgba(5,20,40,.6)}
+.dtop{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.dtitle{font-weight:700}.dtitle small{display:block;font-weight:400;color:var(--d-mut);font-size:.78rem}
+.chips{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.chips>span{font-size:.78rem;color:var(--d-mut);margin-inline-end:2px}
+.chips button{border:1px solid var(--d-line);background:transparent;color:var(--d-text);border-radius:8px;padding:3px 11px;font-size:.82rem;cursor:pointer}
+.chips button.on{background:var(--d-t);color:#06232b;border-color:var(--d-t);font-weight:700}
+.dk{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-bottom:12px}
+@media(min-width:720px){.dk{grid-template-columns:repeat(4,1fr)}}
+.k{background:var(--d-card);border:1px solid var(--d-line);border-radius:12px;padding:10px 12px;border-inline-start:3px solid var(--d-t)}
+.k span{display:block;font-size:.76rem;color:var(--d-mut)}
+.k b{display:block;font-size:1.35rem;line-height:1.3;direction:ltr;text-align:start}
+.k em{font-style:normal;font-size:.76rem;direction:ltr;display:inline-block}
+.up{color:var(--d-t)}.dn{color:var(--d-neg)}.nt{color:var(--d-mut)}
+.pn{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:10px}
+@media(min-width:720px){.pn.two{grid-template-columns:1.5fr 1fr}.pn.eq{grid-template-columns:1fr 1fr}}
+.pc{background:var(--d-card);border:1px solid var(--d-line);border-radius:12px;padding:12px;min-width:0}
+.pc h4{margin:0 0 8px;font-size:.88rem;font-weight:600}
+.pc h4 small{color:var(--d-mut);font-weight:400}
+.dash svg{width:100%;height:auto;display:block;direction:ltr}
+.gl{stroke:var(--d-line);stroke-width:1}.gt{fill:var(--d-mut);font-size:10px}
+.la{fill:none;stroke:var(--d-t);stroke-width:2.4;stroke-linejoin:round}
+.lb{fill:none;stroke:var(--d-g);stroke-width:1.6;stroke-dasharray:4 3}
+.ar-fill{fill:url(#g1)}
+.dot{fill:var(--d-t)}
+.leg{display:flex;gap:14px;font-size:.76rem;color:var(--d-mut);margin-top:6px;flex-wrap:wrap}
+.leg s{display:inline-block;width:10px;height:3px;border-radius:2px;margin-inline-end:5px;vertical-align:middle;text-decoration:none}
+.hb{display:grid;grid-template-columns:96px 1fr 50px;gap:8px;align-items:center;margin:8px 0;font-size:.8rem}
+.hb .tr{height:9px;border-radius:5px;background:var(--d-line);direction:ltr;overflow:hidden}
+.hb .tr i{display:block;height:100%;background:var(--d-t);border-radius:5px;transition:width .5s}
+.hb em{font-style:normal;color:var(--d-mut);direction:ltr;text-align:end}
+.dn-w{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center}
+.dn-w ul{list-style:none;margin:0;padding:0;font-size:.8rem}
+.dn-w li{margin:5px 0}
+.tw{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:.8rem;min-width:520px}
+th{color:var(--d-mut);font-weight:500;text-align:start;border-bottom:1px solid var(--d-line);padding:6px 8px}
+td{padding:7px 8px;border-bottom:1px solid var(--d-line)}
+td.n{direction:ltr;text-align:start}
+.bd{display:inline-block;border-radius:6px;padding:1px 9px;font-size:.74rem}
+.s-act{background:rgba(63,216,207,.16);color:var(--d-t)}.s-rev{background:rgba(108,143,184,.2);color:#a9c1de}.s-exp{background:rgba(240,133,122,.16);color:var(--d-neg)}.s-cls{background:rgba(138,153,166,.18);color:var(--d-g)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.stp{border:1px solid var(--d-line);border-radius:10px;padding:8px;text-align:center;font-size:.76rem;color:var(--d-mut)}
+.stp b{display:block;color:var(--d-text);font-size:.9rem}
+.stp.ok{border-color:var(--d-t)}.stp.ok i{color:var(--d-t)}.stp i{font-style:normal;display:block;font-size:.74rem}
+.pgs{display:flex;gap:6px;border-top:1px solid var(--d-line);padding-top:10px;margin-top:2px;flex-wrap:wrap;align-items:center}
+.pgs button{border:0;background:transparent;color:var(--d-mut);padding:6px 14px;border-radius:8px 8px 0 0;font-size:.86rem;cursor:pointer;border-bottom:2px solid transparent}
+.pgs button.on{color:var(--d-text);border-bottom-color:var(--d-t);background:var(--d-card);font-weight:700}
+.pgs small{margin-inline-start:auto;color:var(--d-mut);font-size:.74rem}
+.note{font-size:.8rem;color:var(--muted);margin-top:10px}
+
+/* ledger experience */
+.row{display:grid;grid-template-columns:170px 1fr;gap:18px;border-top:1px solid var(--line);padding:20px 0}
+.row:first-of-type{border-top:0}
+.row .d{color:var(--accent);font-weight:700;font-size:.92rem}
+.row h3{margin:0;font-size:1.15rem}
+.row .org{color:var(--muted);margin:0 0 8px}
+.row ul{margin:0;padding-inline-start:18px;color:var(--muted)}
+.row li{margin:5px 0}
+@media(max-width:620px){.row{grid-template-columns:1fr;gap:4px}}
+.seal{display:flex;gap:14px;align-items:center}
+.seal .y{flex:none;width:54px;height:54px;border-radius:50%;border:2px dashed var(--tiff);display:grid;place-items:center;color:var(--accent);font-weight:800;font-size:.9rem;direction:ltr}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+ul.tags{list-style:none;padding:0;margin:14px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+ul.tags li{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:5px 15px;font-size:.9rem}
+.clist{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.clist a{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;direction:ltr;text-align:start;word-break:break-all;color:var(--text);text-decoration:none;font-weight:500}
+.clist a:hover{border-color:var(--tiff)}
+.sk{display:grid;grid-template-columns:1fr;gap:14px;margin-top:16px}
+@media(min-width:760px){.sk{grid-template-columns:repeat(2,1fr)}}
+.sk .card h3{margin:0 0 12px;font-size:1rem;color:var(--accent)}
+.sk ul.tags{margin:0}
+.sec{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0 0 12px}
+.sec em{font-style:normal;color:var(--muted);font-size:.82rem;margin-inline-end:4px}
+.sec .c{font-size:.8rem;color:var(--accent);background:var(--soft);border-radius:999px;padding:1px 12px}
+.al{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;font-size:.8rem;margin:9px 0}
+.al em{font-style:normal;color:var(--d-mut);direction:ltr}
+footer{padding:24px 0 40px;color:var(--muted);font-size:.88rem;text-align:center}
+
+:root,:root[data-theme="dark"],:root:not([data-theme="light"]){--bg:#0a1024;--card:#131d3a;--text:#eef3fb;--muted:#a3b0c9;--accent:#5ee6dc;--tiff:#22d3c8;--navy:#9db8ea;--soft:#16334a;--line:#263456}
+:root[data-theme="light"]{--bg:#e9eef6;--card:#fff;--text:#101c3a;--muted:#55627d;--accent:#067a76;--tiff:#0abab5;--navy:#1b2f63;--soft:#d6f1f0;--line:#cfd8e8}
+body{background:radial-gradient(60vw 60vw at 100% 0,rgba(34,211,200,.17),transparent 70%),radial-gradient(70vw 70vw at 0 55%,rgba(99,102,241,.18),transparent 70%),var(--bg);background-attachment:fixed}
+h1 em{background:linear-gradient(90deg,var(--tiff),#8b9cff);-webkit-background-clip:text;background-clip:text;color:transparent}
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;background:linear-gradient(90deg,var(--tiff),#8b9cff);z-index:20;width:0}
+.nv{position:sticky;top:env(safe-area-inset-top,0px);z-index:15;display:flex;gap:6px;overflow-x:auto;padding:8px;border:1px solid var(--line);border-radius:99px;background:var(--card)}
+.nv a,.nv button{color:var(--text);text-decoration:none;white-space:nowrap;padding:4px 12px;border-radius:99px;border:0;background:none;font-size:.9rem;cursor:pointer}
+.nv a:hover{background:var(--soft)}
+.glass{background:linear-gradient(145deg,var(--card),transparent 160%);border:1px solid var(--line);border-radius:22px;padding:20px}
+.tilt{transition:transform .25s,border-color .25s}.tilt:hover,.tilt:active{transform:translateY(-6px) rotate(-.6deg);border-color:var(--tiff)}
+.aw{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}.aw i{font-size:2.4rem;font-style:normal}.aw b{display:block;color:var(--accent);font-size:1.6rem}
+.xk{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin-bottom:16px}.xk div{background:var(--soft);border-radius:14px;padding:10px}.xk b{display:block;font-size:1.3rem;direction:ltr}
+.ag{display:grid;grid-template-columns:90px 1fr 70px;gap:8px;align-items:center;width:100%;background:none;border:0;color:var(--text);padding:5px;border-radius:10px;cursor:pointer;text-align:start}.ag.on{background:var(--soft)}
+.ag i{display:block;height:12px;border-radius:9px;background:linear-gradient(90deg,var(--tiff),#8b9cff);transition:width .6s}
+.xc{display:block;margin:12px 0}
+.xr{border-top:1px solid var(--line);padding:10px 0;cursor:pointer}.xr summary{display:flex;justify-content:space-between;gap:8px}.xr p{margin:6px 0;color:var(--muted)}
+.bad{color:#fb7185}.ok{color:var(--accent)}
+.rv{opacity:0;transform:translateY(24px);transition:.6s}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+.pgs{flex-wrap:wrap}
+#dview[hidden],#arx[hidden]{display:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo">RA</div>
+  <button class="lang" id="lb" type="button"><span class="ar">English</span><span class="en">العربية</span></button>
+</header>
+
+<div id="bar"></div><nav class="nv"><a href="#about"><span class="ar">نبذة</span><span class="en">About</span></a><a href="#dash"><span class="ar">اللوحات</span><span class="en">Dashboards</span></a><a href="#awards"><span class="ar">التكريمات</span><span class="en">Awards</span></a><a href="#contact"><span class="ar">تواصل</span><span class="en">Contact</span></a><button type="button" id="tm" aria-label="Theme">◐</button></nav>
+<div class="hero">
+  <span class="badge"><span class="ar">محاسبة · تقارير مالية · لوحات مؤشرات · تحليل بيانات</span><span class="en">Accountant · Financial Reporting · Dashboards · Data Analysis</span></span>
+  <h1><span class="ar">رغد <em>الشايع</em></span><span class="en">Raghad <em>Alshaye</em></span></h1>
+  <p class="role"><span class="ar">متخصصة في المحاسبة والمراجعة والامتثال</span><span class="en">Accounting, Audit &amp; Compliance Professional</span></p>
+  <p class="sum"><span class="ar">أحوّل الأرقام إلى صورة واضحة، بدقة ومنهج رقابي.</span><span class="en">Turning numbers into a clear picture, with accuracy and control.</span></p>
+  <div class="cta">
+    <a class="p" href="#dash"><span class="ar">شاهد نماذج لوحات المؤشرات</span><span class="en">Explore sample dashboards</span></a>
+    <a class="s" href="#contact"><span class="ar">تواصل معي</span><span class="en">Contact me</span></a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>3+</b><span><span class="ar">سنوات خبرة</span><span class="en">years of experience</span></span></div>
+    <div class="stat"><b>5</b><span><span class="ar">شهادات مهنية ودورات احترافية</span><span class="en">professional certifications &amp; courses</span></span></div>
+    <div class="stat"><b>ZATCA</b><span><span class="ar">إقرارات ضريبة القيمة المضافة</span><span class="en">VAT returns filed</span></span></div>
+    <div class="stat"><b class="sm">Power BI · Excel</b><span><span class="ar">تقارير ولوحات مؤشرات</span><span class="en">reports &amp; dashboards</span></span></div>
+  </div>
+</div>
+
+<section id="about"><div class="hd"><h2><span class="ar">نبذة عني</span><span class="en">About Me</span></h2></div><div class="glass"><div class="ar"><p>متخصصة في المحاسبة، أمتلك خبرة عملية تتجاوز ثلاث سنوات في العمليات المالية ومحاسبة الإيرادات والامتثال لضريبة القيمة المضافة والتسويات وإعداد التقارير المالية.</p><p>تمتد اهتماماتي المهنية إلى المراجعة الداخلية والخارجية، وتقييم المخاطر، والرقابة الداخلية، والامتثال التنظيمي والحوكمة المالية.</p><p>وأسعى إلى الجمع بين المعرفة المحاسبية والتفكير التحليلي والمنهج الرقابي لتعزيز الشفافية والمساءلة وموثوقية المعلومات المالية.</p></div><div class="en"><p>An Accounting professional with over three years of practical experience in financial operations, revenue accounting, VAT compliance, reconciliations, and financial reporting.</p><p>My professional interests extend to internal and external audit, risk assessment, internal controls, regulatory compliance, and financial governance.</p><p>With a foundation in accounting and audit training, I aim to combine financial accuracy, analytical thinking, and a control-oriented approach to support transparency, accountability, and organizational performance.</p></div></div></section>
+
+<section id="skills">
+  <div class="hd"><h2><span class="ar">ماذا أقدّم</span><span class="en">What I Do</span></h2></div>
+  <div class="bento" style="margin-top:16px">
+    <div class="card wide"><div class="ico">📈</div><h3><span class="ar">لوحات المؤشرات والتقارير التفاعلية</span><span class="en">Dashboards &amp; Interactive Reports</span></h3><p><span class="ar">لوحات Power BI و Excel لمتابعة الإيرادات والمصروفات والمخزون والعقود والمشاريع وغيرها من المؤشرات المالية بصورة مرئية تساعد الإدارة على اتخاذ القرار.</span><span class="en">Power BI and Excel dashboards that track revenues, expenses, inventory, contracts, projects and other key financial indicators visually, helping management decide.</span></p>
+      <svg class="spark" viewBox="0 0 200 70" aria-hidden="true"><polyline points="0,58 25,48 50,52 75,34 100,40 125,22 150,28 175,10 200,16" fill="none" stroke="#5fd6cf" stroke-width="3" stroke-linejoin="round"/><polyline points="0,62 25,56 50,58 75,48 100,50 125,40 150,44 175,32 200,34" fill="none" stroke="#8fa6b8" stroke-width="2" stroke-dasharray="5 4"/></svg></div>
+    <div class="card"><div class="ico">📑</div><h3><span class="ar">التقارير المالية</span><span class="en">Financial Reporting</span></h3><p><span class="ar">إعداد وتحليل القوائم المالية وفق IPSAS و IFRS وتقارير دورية لإدارة المراجعة.</span><span class="en">Compiling and analyzing financial statements under IPSAS and IFRS, plus periodic reports for the audit department.</span></p></div>
+    <div class="card"><div class="ico">🔎</div><h3><span class="ar">تحليل البيانات والانحرافات</span><span class="en">Data &amp; Variance Analysis</span></h3><p><span class="ar">تحليل انحرافات الميزانية والتوقعات، وتسوية سجلات ERP مع الفواتير والإيرادات.</span><span class="en">Analyzing budget and forecast variances and reconciling ERP records against invoices and revenue.</span></p></div>
+    <div class="card"><div class="ico">🧾</div><h3><span class="ar">الضريبة والامتثال</span><span class="en">VAT &amp; Compliance</span></h3><p><span class="ar">إعداد وتقديم الإقرارات الضريبية لهيئة الزكاة والضريبة والجمارك وتقييم مخاطر الامتثال.</span><span class="en">Preparing and filing VAT returns to ZATCA and assessing compliance risks.</span></p></div>
+    <div class="card"><div class="ico">⚙️</div><h3><span class="ar">الأنظمة المالية</span><span class="en">Financial Systems</span></h3><p><span class="ar">تخطيط وتحسين أنظمة المحاسبة والفوترة بما يتوافق مع متطلبات ZATCA.</span><span class="en">Planning and improving accounting and billing systems in line with ZATCA requirements.</span></p></div>
+    <div class="card"><div class="ico">📂</div><h3><span class="ar">العقود والمقترحات المالية</span><span class="en">Contracts &amp; Proposals</span></h3><p><span class="ar">متابعة العقود عبر منصة اعتماد وإعداد المقترحات المالية المرتبطة بها.</span><span class="en">Following up contracts on Etimad and preparing the related financial proposals.</span></p></div>
+  </div>
+</section>
+
+<section id="dash">
+  <div class="hd"><h2><span class="ar">نماذج لوحات المؤشرات</span><span class="en">Sample Dashboards</span></h2></div>
+  <p class="lead"><span class="ar">صفحات تقرير بأسلوب Power BI: الإيرادات، العقود، ضريبة القيمة المضافة، والمخزون، والذمم المدينة والمطابقات. جرّبي الفلاتر والتنقل بين الصفحات. الأرقام افتراضية للعرض فقط وليست بيانات أي جهة.</span><span class="en">Power BI-style report pages: revenue, contracts, VAT and inventory, receivables and reconciliations. Try the slicers and page tabs. All figures are dummy values for demonstration, not any organization’s data.</span></p>
+  <div class="dash">
+    <div class="dtop"><div class="dtitle" id="dtitle"></div><div class="chips" id="dsl"></div></div>
+    <div id="dview"></div>
+    <div id="arx" hidden><p class="lead"><span class="ar">الأرصدة وأعمار الديون وفروقات المطابقة. اضغطي على فئة عمرية للتصفية، أو على عميل لعرض التفاصيل. البيانات افتراضية.</span><span class="en">Balances, aging and reconciliation differences. Tap an age bucket to filter, or a customer for details. Dummy data.</span></p><div><div class="xk" id="xk"></div><div id="xage"></div><label class="xc"><input type="checkbox" id="xd"> <span class="ar">الفروقات فقط</span><span class="en">Differences only</span></label><div id="xrows"></div></div></div>
+    <div class="pgs" id="pgs"></div>
+  </div>
+  <p class="note"><span class="ar">المبالغ بمليون ريال سعودي، والمخزون بالوحدات، والذمم بالآلاف.</span><span class="en">Amounts in SAR millions; inventory in units; receivables in thousands (K).</span></p>
+</section>
+
+<section>
+  <div class="hd"><h2><span class="ar">الخبرة العملية</span><span class="en">Experience</span></h2></div>
+  <div style="margin-top:14px">
+    <div class="row"><div class="d"><span class="ar">نوفمبر 2023 – أكتوبر 2026</span><span class="en">Nov 2023 – Oct 2026</span></div>
+      <div><h3><span class="ar">محاسبة</span><span class="en">Accountant</span></h3><p class="org"><span class="ar">جامعة القصيم</span><span class="en">Qassim University</span></p>
+      <div class="sec"><em><span class="ar">القطاعات:</span><span class="en">Sectors:</span></em><span class="c"><span class="ar">القطاع الحكومي</span><span class="en">Public Sector</span></span><span class="c"><span class="ar">القطاع الخاص</span><span class="en">Private Sector</span></span><span class="c"><span class="ar">القطاع الصحي</span><span class="en">Healthcare</span></span><span class="c"><span class="ar">القطاع التعليمي</span><span class="en">Education</span></span></div>
+      <ul>
+        <li><span class="ar">إعداد وتحليل القوائم المالية وفق المعايير المحاسبية.</span><span class="en">Compiled and analyzed financial statements in line with accounting standards.</span></li>
+        <li><span class="ar">إعداد تقارير دورية لإدارة المراجعة لدعم دورات التدقيق.</span><span class="en">Produced periodic reports for the audit department, supporting timely audit cycles.</span></li>
+        <li><span class="ar">تقييم المخاطر المالية ومخاطر الامتثال والتوصية بإجراءات تصحيحية.</span><span class="en">Assessed financial and compliance risks and recommended corrective actions.</span></li>
+        <li><span class="ar">إعداد وتقديم إقرارات ضريبة القيمة المضافة لـ ZATCA.</span><span class="en">Prepared and submitted periodic VAT returns to ZATCA.</span></li>
+        <li><span class="ar">تسوية سجلات ERP مع بيانات الفواتير والإيرادات ومعالجة الفروقات.</span><span class="en">Reconciled ERP records against invoice and revenue data, resolving discrepancies.</span></li>
+        <li><span class="ar">تخطيط وتحسين أنظمة المحاسبة والمالية والفوترة وفق متطلبات ZATCA.</span><span class="en">Planned and improved accounting, financial and billing systems per ZATCA requirements.</span></li>
+        <li><span class="ar">متابعة العقود في منصة اعتماد وإعداد المقترحات المالية.</span><span class="en">Managed contract follow-up on Etimad and prepared financial proposals.</span></li>
+        <li><span class="ar">مراقبة مخصصات الميزانية والتوقعات المالية وتحديد الانحرافات.</span><span class="en">Monitored budget allocations and projections, identifying variances.</span></li>
+        <li><span class="ar">تطوير لوحات مؤشرات Power BI و Excel لمتابعة الإيرادات والمصروفات والمخزون والعقود والمشاريع.</span><span class="en">Developed Power BI and Excel dashboards to track revenues, expenses, inventory, contracts and projects.</span></li>
+      </ul></div></div>
+    <div class="row"><div class="d"><span class="ar">أكتوبر – نوفمبر 2023</span><span class="en">Oct – Nov 2023</span></div>
+      <div><h3><span class="ar">متدربة محاسبة – الذمم المدينة والدائنة</span><span class="en">Accounting Trainee – AR &amp; AP</span></h3><p class="org"><span class="ar">Al-fahd Trading, Industry &amp; Contracting، القصيم</span><span class="en">Al-fahd Trading, Industry &amp; Contracting, Qassim</span></p>
+      <ul>
+        <li><span class="ar">تدريب عملي كمحاسبة على المبيعات (الذمم المدينة).</span><span class="en">Hands-on accounting training on sales (Accounts Receivable).</span></li>
+        <li><span class="ar">تدريب عملي كمحاسبة على المشتريات (الذمم الدائنة).</span><span class="en">Hands-on accounting training on purchases (Accounts Payable).</span></li>
+      </ul></div></div>
+    <div class="row"><div class="d"><span class="ar">أغسطس – أكتوبر 2023</span><span class="en">Aug – Oct 2023</span></div>
+      <div><h3><span class="ar">متدربة تدقيق</span><span class="en">Audit Internship Trainee</span></h3><p class="org"><span class="ar">الديوان العام للمحاسبة، القصيم</span><span class="en">General Court of Audit (GCA), Qassim</span></p>
+      <ul>
+        <li><span class="ar">اكتساب خبرة عملية في تخطيط التدقيق والرقابة المالية وإجراءات الرقابة الحكومية.</span><span class="en">Gained practical exposure to audit planning, financial control and governmental oversight.</span></li>
+        <li><span class="ar">المساعدة في تحديد وتحليل المخاطر في مهام التدقيق بالقطاع العام.</span><span class="en">Assisted in risk identification and analysis in public-sector audit engagements.</span></li>
+      </ul></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="hd"><h2><span class="ar">التعليم</span><span class="en">Education</span></h2></div>
+  <div class="cg" style="margin-top:16px">
+    <div class="card seal"><span class="y">2023</span><div><h3 style="margin:0"><span class="ar">بكالوريوس المحاسبة بمرتبة الشرف</span><span class="en">Bachelor of Accounting, Honors</span></h3><p><span class="ar">جامعة القصيم (2019 – 2023)</span><span class="en">Qassim University (2019 – 2023)</span></p></div></div>
+  </div>
+</section>
+
+<section>
+  <div class="hd"><h2><span class="ar">الشهادات</span><span class="en">Certifications</span></h2></div>
+  <div class="cg" style="margin-top:16px">
+    <div class="card seal"><span class="y">2025</span><div><h3 style="margin:0"><span class="ar">أخصائي ضريبة القيمة المضافة</span><span class="en">VAT Specialist Certification</span></h3><p>SOCPA</p></div></div>
+    <div class="card seal"><span class="y">2024</span><div><h3 style="margin:0"><span class="ar">معايير IPSAS المعتمدة</span><span class="en">Certified IPSAS</span></h3><p>ACCA</p></div></div>
+    <div class="card seal"><span class="y">2024</span><div><h3 style="margin:0"><span class="ar">إدارة دورة الإيرادات (RCM) – 60 ساعة</span><span class="en">Revenue Cycle Management (RCM) – 60 hours</span></h3><p>NAWA Training</p></div></div>
+    <div class="card seal"><span class="y">2024</span><div><h3 style="margin:0"><span class="ar">التأهيل لأخصائي ضريبة القيمة المضافة – 60 ساعة</span><span class="en">VAT Specialist Preparation – 60 hours</span></h3><p>NYL Training</p></div></div>
+    <div class="card seal"><span class="y">2023</span><div><h3 style="margin:0">Career Catalyst: Audit</h3><p>KPMG</p></div></div>
+  </div>
+</section>
+
+<section id="awards"><div class="hd"><h2><span class="ar">التكريمات</span><span class="en">Honors &amp; Awards</span></h2></div><div class="aw"><div class="glass tilt"><i>🎓</i><b>2023</b><h3><span class="ar">مرتبة الشرف – بكالوريوس المحاسبة، جامعة القصيم</span><span class="en">Honors – Bachelor of Accounting, Qassim University</span></h3></div><div class="glass tilt"><i>🏆</i><b>2024</b><h3><span class="ar">تكريم للجهود المميزة – درع تقديري</span><span class="en">Recognition for Outstanding Efforts – Honorary Shield</span></h3></div><div class="glass tilt" style="border:2px solid var(--tiff);background:linear-gradient(135deg,var(--soft),var(--card));box-shadow:0 0 28px rgba(34,211,200,.35)"><i>🌟</i><b>2025</b><h3><span class="ar">شهادة شكر وتقدير للجهود الاستثنائية</span><span class="en">Certificate of Thanks and Appreciation for Exceptional Efforts</span></h3></div></div></section>
+
+<section id="skills-list">
+  <div class="hd"><h2><span class="ar">المهارات</span><span class="en">Skills</span></h2></div>
+  <div class="sk">
+    <div class="card"><h3><span class="ar">المهارات المالية</span><span class="en">Financial Skills</span></h3><ul class="tags">
+      <li><span class="ar">التقارير المالية</span><span class="en">Financial Reporting</span></li>
+      <li><span class="ar">المعايير المحاسبية (IPSAS و IFRS)</span><span class="en">Accounting Standards (IPSAS &amp; IFRS)</span></li>
+      <li><span class="ar">الضريبة والامتثال لـ ZATCA</span><span class="en">VAT &amp; ZATCA Compliance</span></li>
+      <li><span class="ar">التدقيق الداخلي والامتثال</span><span class="en">Internal Audit &amp; Compliance</span></li>
+      <li><span class="ar">تسوية الحسابات</span><span class="en">Account Reconciliation</span></li>
+      <li><span class="ar">الميزانية والرقابة المالية</span><span class="en">Budgeting &amp; Financial Control</span></li>
+    </ul></div>
+    <div class="card"><h3><span class="ar">المهارات التحليلية والإدارية</span><span class="en">Analytical &amp; Management Skills</span></h3><ul class="tags">
+      <li><span class="ar">تحليل الانحرافات والمخاطر</span><span class="en">Variance &amp; Risk Analysis</span></li>
+      <li><span class="ar">إدارة العقود والمقترحات المالية</span><span class="en">Contract &amp; Proposal Management</span></li>
+      <li><span class="ar">إعداد السياسات والإجراءات</span><span class="en">Policy &amp; Procedure Development</span></li>
+      <li><span class="ar">التفكير التحليلي</span><span class="en">Analytical Thinking</span></li>
+    </ul></div>
+    <div class="card"><h3><span class="ar">المهارات التقنية</span><span class="en">Technical Skills</span></h3><ul class="tags">
+      <li>Advanced Excel</li><li>Power BI</li>
+      <li><span class="ar">التحليل ولوحات المؤشرات</span><span class="en">Analysis &amp; Dashboards</span></li>
+      <li><span class="ar">أنظمة ERP و SAP و Oracle المالية</span><span class="en">ERP, SAP &amp; Oracle Financial Systems</span></li>
+    </ul></div>
+    <div class="card"><h3><span class="ar">اللغات</span><span class="en">Languages</span></h3><ul class="tags">
+      <li><span class="ar">العربية</span><span class="en">Arabic</span></li>
+      <li><span class="ar">الإنجليزية</span><span class="en">English</span></li>
+    </ul></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="hd"><h2><span class="ar">تواصل معي</span><span class="en">Get in Touch</span></h2></div>
+  <p class="lead"><span class="ar">القصيم، المملكة العربية السعودية</span><span class="en">Qassim, Saudi Arabia</span></p>
+  <div class="clist">
+    <a href="mailto:RaghadAlshaye.Acc@gmail.com">✉️ RaghadAlshaye.Acc@gmail.com</a>
+    <a href="tel:+966507003091">📞 +966 50 700 3091</a>
+    <a href="https://linkedin.com/in/raghadsuliman" target="_blank" rel="noopener">🔗 linkedin.com/in/raghadsuliman</a>
+  </div>
+</section>
+<footer>© 2026 Raghad Alshaye · رغد الشايع</footer>
+</div>
+
+<script>
+(function(){
+var h=document.documentElement,pg="rev",q=0,fl="all";
+var MA=["ينا","فبر","مار","أبر","ماي","يون","يول","أغس","سبت","أكت","نوف","ديس"],ME=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+var act=[18,19,21,22,24,25,23,26,27,28,30,31],bud=[19,19,20,23,23,24,25,26,26,27,29,30],coll=[91,93,92,95];
+var svc=[{n:{ar:"الخدمات الأساسية",en:"Core services"},p:38},{n:{ar:"المبيعات",en:"Sales"},p:24},{n:{ar:"البرامج",en:"Programs"},p:18},{n:{ar:"الشراكات",en:"Partnerships"},p:12},{n:{ar:"أخرى",en:"Other"},p:8}];
+var cats=[{n:{ar:"التوريدات",en:"Supplies"},v:52},{n:{ar:"الصيانة",en:"Maintenance"},v:34},{n:{ar:"الخدمات",en:"Services"},v:29},{n:{ar:"التقنية والأنظمة",en:"IT & Systems"},v:21},{n:{ar:"الاستشارات",en:"Consulting"},v:9}];
+var st=[{k:"act",n:{ar:"سارية",en:"Active"},v:46,c:"var(--d-t)"},{k:"rev",n:{ar:"قيد المراجعة",en:"Under review"},v:12,c:"var(--d-n)"},{k:"exp",n:{ar:"تنتهي خلال 90 يوماً",en:"Expiring ≤ 90 days"},v:9,c:"var(--d-neg)"},{k:"cls",n:{ar:"منتهية",en:"Closed"},v:33,c:"var(--d-g)"}];
+var rows=[["C-1042",0,6.8,"2027-03-31","act"],["C-1057",1,4.2,"2027-01-15","exp"],["C-1063",3,3.5,"2027-09-30","act"],["C-1071",2,2.9,"2026-12-31","exp"],["C-1080",4,1.2,"2027-02-28","rev"],["C-1094",1,5.1,"2028-06-30","act"]];
+var vo=[4.1,4.9,5.3,6.2],vi=[2.6,3.1,3.4,3.9],vs=[["ok","Filed"],["ok","Filed"],["ok","Filed"],["","In prep"]];
+var vsA={Filed:{ar:"تم التقديم",en:"Filed"},"In prep":{ar:"قيد الإعداد",en:"In preparation"}};
+function L(o){return o[h.lang]}
+function S(a){return a.reduce(function(x,y){return x+y},0)}
+function f1(n){return n.toFixed(1)}
+function kp(l,v,d,c){return '<div class="k"><span>'+L(l)+'</span><b>'+v+'</b><em class="'+(c||"nt")+'">'+d+'</em></div>'}
+function chips(o,cur,a){return o.map(function(x){return '<button type="button" data-'+a+'="'+x[0]+'" class="'+(String(x[0])===String(cur)?"on":"")+'">'+L(x[1])+'</button>'}).join("")}
+function hb(it,max,fm){return it.map(function(x){return '<div class="hb"><span>'+L(x.n)+'</span><div class="tr"><i style="width:'+(x.v/max*100).toFixed(0)+'%"></i></div><em>'+fm(x.v)+'</em></div>'}).join("")}
+function line(a,b,lb){
+ var W=360,H=200,p=30,mx=36,n=a.length;
+ function X(i){return p+i*(W-2*p)/(n-1)}function Y(v){return H-26-v/mx*(H-46)}
+ var g="";[0,12,24,36].forEach(function(t){g+='<line class="gl" x1="'+p+'" x2="'+(W-8)+'" y1="'+Y(t)+'" y2="'+Y(t)+'"/><text class="gt" x="'+(p-6)+'" y="'+(Y(t)+3)+'" text-anchor="end">'+t+'</text>'});
+ function P(r){return r.map(function(v,i){return (i?"L":"M")+X(i).toFixed(1)+" "+Y(v).toFixed(1)}).join(" ")}
+ var ar=P(a)+" L"+X(n-1)+" "+Y(0)+" L"+X(0)+" "+Y(0)+" Z";
+ var xl=lb.map(function(t,i){return '<text class="gt" x="'+X(i)+'" y="'+(H-8)+'" text-anchor="middle">'+t+'</text>'}).join("");
+ var dots=a.map(function(v,i){return '<circle class="dot" cx="'+X(i)+'" cy="'+Y(v)+'" r="2.6"/>'}).join("");
+ return '<svg viewBox="0 0 '+W+' '+H+'" role="img"><defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--d-t);stop-opacity:.35"/><stop offset="1" style="stop-color:var(--d-t);stop-opacity:0"/></linearGradient></defs>'+g+'<path class="ar-fill" d="'+ar+'"/><path class="lb" d="'+P(b)+'"/><path class="la" d="'+P(a)+'"/>'+dots+xl+'</svg><div class="leg"><span><s style="background:var(--d-t)"></s>'+L({ar:"فعلي",en:"Actual"})+'</span><span><s style="background:var(--d-g)"></s>'+L({ar:"الموازنة",en:"Budget"})+'</span></div>';
+}
+function donut(){
+ var off=0,sg="";
+ st.forEach(function(x){sg+='<circle r="15.9" cx="21" cy="21" fill="none" style="stroke:'+x.c+'" stroke-width="6" stroke-dasharray="'+x.v+' '+(100-x.v)+'" stroke-dashoffset="'+(25-off)+'"/>';off+=x.v});
+ return '<div class="dn-w"><svg style="width:150px" viewBox="0 0 42 42" role="img"><text x="21" y="22.5" text-anchor="middle" style="fill:var(--d-text);font-size:7px;font-weight:700">100</text><text x="21" y="28" text-anchor="middle" style="fill:var(--d-mut);font-size:3px">'+L({ar:"عقد",en:"contracts"})+'</text>'+sg+'</svg><ul>'+st.map(function(x){return '<li><span style="color:'+x.c+'">●</span> '+L(x.n)+' — '+x.v+'</li>'}).join("")+'</ul></div>';
+}
+function pRev(){
+ var r=q?[(q-1)*3,q*3]:[0,12],a=act.slice(r[0],r[1]),b=bud.slice(r[0],r[1]),lb=(h.lang==="ar"?MA:ME).slice(r[0],r[1]);
+ var sa=S(a),sb=S(b),v=(sa-sb)/sb*100,cr=q?coll[q-1]:Math.round(S(coll)/4*10)/10;
+ var k=kp({ar:"إجمالي الإيرادات",en:"Total revenue"},sa+"M",(v>=0?"▲ +":"▼ ")+f1(v)+"% vs budget",v>=0?"up":"dn")+kp({ar:"الموازنة",en:"Budget"},sb+"M",L({ar:"مستهدف الفترة",en:"Period target"}))+kp({ar:"متوسط شهري",en:"Monthly average"},f1(sa/a.length)+"M",L({ar:"فعلي",en:"Actual"}))+kp({ar:"نسبة التحصيل",en:"Collection rate"},cr+"%",cr>=92?"▲ "+L({ar:"ضمن المستهدف",en:"On target"}):"▼ "+L({ar:"أقل من 92%",en:"Below 92%"}),cr>=92?"up":"dn");
+ var sv=svc.map(function(x){return {n:x.n,v:sa*x.p/100}});
+ return '<div class="dk">'+k+'</div><div class="pn two"><div class="pc"><h4>'+L({ar:"الإيرادات الشهرية مقابل الموازنة",en:"Monthly revenue vs budget"})+' <small>(M)</small></h4>'+line(a,b,lb)+'</div><div class="pc"><h4>'+L({ar:"الإيرادات حسب المصدر",en:"Revenue by source"})+'</h4>'+hb(sv,sa*.4,function(x){return f1(x)+"M"})+'</div></div>';
+}
+function pCon(){
+ var f=rows.filter(function(r){return fl==="all"||r[4]===fl});
+ var k=kp({ar:"العقود السارية",en:"Active contracts"},"46",L({ar:"من 100 عقد",en:"of 100 contracts"}),"up")+kp({ar:"إجمالي القيمة",en:"Total value"},"145M",L({ar:"جميع العقود",en:"All contracts"}))+kp({ar:"تنتهي خلال 90 يوماً",en:"Expiring ≤ 90 days"},"9","▼ "+L({ar:"تحتاج متابعة",en:"Needs follow-up"}),"dn")+kp({ar:"قيد المراجعة",en:"Under review"},"12",L({ar:"بانتظار الاعتماد",en:"Awaiting approval"}));
+ var fo=[["all",{ar:"الكل",en:"All"}],["act",{ar:"سارية",en:"Active"}],["exp",{ar:"تنتهي قريباً",en:"Expiring"}],["rev",{ar:"قيد المراجعة",en:"Review"}]];
+ var tb=f.map(function(r){var s=st.filter(function(x){return x.k===r[4]})[0];return '<tr><td class="n">'+r[0]+'</td><td>'+L(cats[r[1]].n)+'</td><td class="n">'+f1(r[2])+'M</td><td class="n">'+r[3]+'</td><td><span class="bd s-'+r[4]+'">'+L(s.n)+'</span></td></tr>'}).join("");
+ return '<div class="dk">'+k+'</div><div class="pn eq"><div class="pc"><h4>'+L({ar:"حالة العقود",en:"Contract status"})+'</h4>'+donut()+'</div><div class="pc"><h4>'+L({ar:"قيمة العقود حسب الفئة",en:"Contract value by category"})+' <small>(M)</small></h4>'+hb(cats,55,function(x){return x+"M"})+'</div></div><div class="pc"><div class="dtop" style="margin-bottom:6px"><h4 style="margin:0">'+L({ar:"أبرز العقود",en:"Key contracts"})+'</h4><div class="chips">'+chips(fo,fl,"f")+'</div></div><div class="tw"><table><thead><tr><th>ID</th><th>'+L({ar:"الفئة",en:"Category"})+'</th><th>'+L({ar:"القيمة",en:"Value"})+'</th><th>'+L({ar:"تاريخ الانتهاء",en:"End date"})+'</th><th>'+L({ar:"الحالة",en:"Status"})+'</th></tr></thead><tbody>'+tb+'</tbody></table></div></div>';
+}
+function pVat(){
+ var o=q?vo[q-1]:S(vo),i=q?vi[q-1]:S(vi),n=o-i;
+ var k=kp({ar:"ضريبة المخرجات",en:"Output VAT"},f1(o)+"M",L({ar:"على المبيعات",en:"On sales"}))+kp({ar:"ضريبة المدخلات",en:"Input VAT"},f1(i)+"M",L({ar:"على المشتريات",en:"On purchases"}))+kp({ar:"صافي الضريبة",en:"Net VAT payable"},f1(n)+"M",f1(n/o*100)+"% "+L({ar:"من المخرجات",en:"of output"}),"up")+kp({ar:"حالة الإقرارات",en:"Filing status"},q?(vs[q-1][0]?L(vsA.Filed):L(vsA["In prep"])):"3 / 4",L({ar:"إقرارات مقدمة",en:"returns filed"}),q&&!vs[q-1][0]?"dn":"up");
+ var W=360,H=190,p=26,mx=8,bw=22,s="";
+ [0,4,8].forEach(function(t){var y=H-26-t/mx*(H-46);s+='<line class="gl" x1="'+p+'" x2="'+(W-8)+'" y1="'+y+'" y2="'+y+'"/><text class="gt" x="'+(p-5)+'" y="'+(y+3)+'" text-anchor="end">'+t+'</text>'});
+ for(var j=0;j<4;j++){var cx=p+(j+.5)*(W-p-8)/4,op=(!q||q===j+1)?1:.3,ho=vo[j]/mx*(H-46),hi=vi[j]/mx*(H-46);
+  s+='<rect x="'+(cx-bw-2)+'" y="'+(H-26-ho)+'" width="'+bw+'" height="'+ho+'" rx="4" style="fill:var(--d-t);opacity:'+op+'"/><rect x="'+(cx+2)+'" y="'+(H-26-hi)+'" width="'+bw+'" height="'+hi+'" rx="4" style="fill:var(--d-n);opacity:'+op+'"/><text class="gt" x="'+cx+'" y="'+(H-8)+'" text-anchor="middle">Q'+(j+1)+'</text>';}
+ var chart='<svg viewBox="0 0 '+W+' '+H+'" role="img">'+s+'</svg><div class="leg"><span><s style="background:var(--d-t)"></s>'+L({ar:"المخرجات",en:"Output"})+'</span><span><s style="background:var(--d-n)"></s>'+L({ar:"المدخلات",en:"Input"})+'</span></div>';
+ var stp=vs.map(function(x,j){return '<div class="stp '+x[0]+'"><b>Q'+(j+1)+'</b><i>'+(x[0]?"✓ ":"")+L(vsA[x[1]])+'</i></div>'}).join("");
+ return '<div class="dk">'+k+'</div><div class="pn two"><div class="pc"><h4>'+L({ar:"ضريبة المخرجات والمدخلات حسب الربع",en:"Output vs input VAT by quarter"})+' <small>(M)</small></h4>'+chart+'</div><div class="pc"><h4>'+L({ar:"جدول تقديم الإقرارات",en:"Filing tracker"})+'</h4><div class="steps">'+stp+'</div><p style="font-size:.78rem;color:var(--d-mut);margin:12px 0 0">'+L({ar:"يربط الإقرار الضريبي بسجلات ERP والفواتير قبل التقديم لهيئة الزكاة والضريبة والجمارك.",en:"Each return is reconciled to ERP and invoice records before filing with ZATCA."})+'</p></div></div>';
+}
+var iin=[820,760,900,880,940,910,860,990,1020,970,1040,1100],iout=[850,830,850,980,900,1000,880,920,980,1010,1000,1040],i0=4200,stk=[];
+(function(){var s=i0;iin.forEach(function(v,i){s+=v-iout[i];stk.push(s)})})();
+var ic=[{n:{ar:"مواد خام",en:"Raw materials"},p:38.2},{n:{ar:"مستهلكات",en:"Consumables"},p:27.8},{n:{ar:"منتجات جاهزة",en:"Finished goods"},p:20.8},{n:{ar:"قطع غيار",en:"Spare parts"},p:8.8},{n:{ar:"مواد تغليف",en:"Packaging"},p:4.4}];
+var al=[["SKU-2041",4,95,300,"crit"],["SKU-1190",3,310,400,"low"],["SKU-1352",1,420,450,"low"],["SKU-1007",0,2180,1500,"ok"],["SKU-1210",2,640,500,"ok"]];
+var ast={ok:{n:{ar:"سليم",en:"Healthy"},c:"s-act"},low:{n:{ar:"منخفض",en:"Low"},c:"s-rev"},crit:{n:{ar:"حرج",en:"Critical"},c:"s-exp"}};
+function nf(x){return x.toLocaleString("en-US")}
+function gb(a,b,lb){
+ var W=360,H=190,p=34,mx=1200,n=a.length,sl=(W-p-8)/n,bw=Math.min(n>6?13:28,sl/2-1.5),s='';
+ function Y(v){return H-26-v/mx*(H-46)}
+ [0,400,800,1200].forEach(function(t){s+='<line class="gl" x1="'+p+'" x2="'+(W-8)+'" y1="'+Y(t)+'" y2="'+Y(t)+'"/><text class="gt" x="'+(p-5)+'" y="'+(Y(t)+3)+'" text-anchor="end">'+t+'</text>'});
+ a.forEach(function(v,i){var cx=p+(i+.5)*sl;s+='<rect x="'+(cx-bw-1)+'" y="'+Y(v)+'" width="'+bw+'" height="'+(H-26-Y(v))+'" rx="3" style="fill:var(--d-t)"/><rect x="'+(cx+1)+'" y="'+Y(b[i])+'" width="'+bw+'" height="'+(H-26-Y(b[i]))+'" rx="3" style="fill:var(--d-n)"/><text class="gt" x="'+cx+'" y="'+(H-8)+'" text-anchor="middle">'+lb[i]+'</text>'});
+ return '<svg viewBox="0 0 '+W+' '+H+'" role="img">'+s+'</svg><div class="leg"><span><s style="background:var(--d-t)"></s>'+L({ar:"وارد",en:"Received"})+'</span><span><s style="background:var(--d-n)"></s>'+L({ar:"مصروف",en:"Issued"})+'</span></div>';
+}
+function sline(a,lb){
+ var W=360,H=190,p=38,lo=3800,hi=4400,n=a.length;
+ function X(i){return p+i*(W-p-10)/(n-1)}function Y(v){return H-26-(v-lo)/(hi-lo)*(H-46)}
+ var g='';[3800,4100,4400].forEach(function(t){g+='<line class="gl" x1="'+p+'" x2="'+(W-10)+'" y1="'+Y(t)+'" y2="'+Y(t)+'"/><text class="gt" x="'+(p-5)+'" y="'+(Y(t)+3)+'" text-anchor="end">'+t+'</text>'});
+ var d=a.map(function(v,i){return (i?'L':'M')+X(i).toFixed(1)+' '+Y(v).toFixed(1)}).join(' ');
+ var ar=d+' L'+X(n-1)+' '+Y(lo)+' L'+X(0)+' '+Y(lo)+' Z';
+ var xl=lb.map(function(t,i){return '<text class="gt" x="'+X(i)+'" y="'+(H-8)+'" text-anchor="middle">'+t+'</text>'}).join('');
+ var dots=a.map(function(v,i){return '<circle class="dot" cx="'+X(i)+'" cy="'+Y(v)+'" r="2.6"/>'}).join('');
+ return '<svg viewBox="0 0 '+W+' '+H+'" role="img"><defs><linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:var(--d-t);stop-opacity:.35"/><stop offset="1" style="stop-color:var(--d-t);stop-opacity:0"/></linearGradient></defs>'+g+'<path d="'+ar+'" style="fill:url(#g2)"/><line class="lb" x1="'+p+'" x2="'+(W-10)+'" y1="'+Y(3900)+'" y2="'+Y(3900)+'"/><path class="la" d="'+d+'"/>'+dots+xl+'</svg><div class="leg"><span><s style="background:var(--d-t)"></s>'+L({ar:"الرصيد الختامي",en:"Closing stock"})+'</span><span><s style="background:var(--d-g)"></s>'+L({ar:"حد الأمان",en:"Safety level"})+'</span></div>';
+}
+function pInv(){
+ var r=q?[(q-1)*3,q*3]:[0,12],a=iin.slice(r[0],r[1]),b=iout.slice(r[0],r[1]),lb=(h.lang==="ar"?MA:ME).slice(r[0],r[1]),sk=stk.slice(r[0],r[1]);
+ var ra=S(a),rb=S(b),cl=sk[sk.length-1],op=r[0]?stk[r[0]-1]:i0,net=cl-op,days=Math.round(cl/(rb/(a.length*30)));
+ var k=kp({ar:"الكميات الواردة",en:"Units received"},nf(ra),"▲ "+L({ar:"إدخال للمخزن",en:"Goods in"}),"up")+kp({ar:"الكميات المصروفة",en:"Units issued"},nf(rb),"▼ "+L({ar:"إخراج من المخزن",en:"Goods out"}),"nt")+kp({ar:"الرصيد الختامي",en:"Closing stock"},nf(cl),(net>=0?"▲ +":"▼ −")+nf(Math.abs(net))+" "+L({ar:"عن الافتتاحي",en:"vs opening"}),net>=0?"up":"dn")+kp({ar:"أيام التغطية",en:"Days of cover"},days+" "+L({ar:"يوم",en:"d"}),L({ar:"بمعدل الصرف الحالي",en:"at current issue rate"}));
+ var cs=ic.map(function(x){return {n:x.n,v:Math.round(cl*x.p/100)}});
+ var alr=al.map(function(x){return '<div class="al"><span>'+x[0]+' · '+L(ic[x[1]].n)+'</span><em>'+nf(x[2])+' / '+nf(x[3])+'</em><span class="bd '+ast[x[4]].c+'">'+L(ast[x[4]].n)+'</span></div>'}).join('');
+ return '<div class="dk">'+k+'</div><div class="pn two"><div class="pc"><h4>'+L({ar:"الوارد مقابل المصروف",en:"Goods received vs issued"})+' <small>('+L({ar:"وحدات",en:"units"})+')</small></h4>'+gb(a,b,lb)+'</div><div class="pc"><h4>'+L({ar:"المخزون حسب الفئة",en:"Stock by category"})+'</h4>'+hb(cs,cl*.45,nf)+'</div></div><div class="pn two"><div class="pc"><h4>'+L({ar:"الرصيد الختامي مقابل حد الأمان",en:"Closing stock vs safety level"})+'</h4>'+sline(sk,lb)+'</div><div class="pc"><h4>'+L({ar:"تنبيهات إعادة الطلب",en:"Reorder alerts"})+' <small>('+L({ar:"المتوفر / نقطة الطلب",en:"on hand / reorder point"})+')</small></h4>'+alr+'</div></div>';
+}
+var T={rev:{ar:"الإيرادات",en:"Revenue"},con:{ar:"العقود",en:"Contracts"},vat:{ar:"ضريبة القيمة المضافة",en:"VAT"},inv:{ar:"المخزون",en:"Inventory"},ar:{ar:"الذمم والمطابقات",en:"Receivables & Reconciliations"}};
+function render(){
+ var ks=["rev","con","vat","inv","ar"];
+ document.getElementById("arx").hidden=pg!=="ar";document.getElementById("dview").hidden=pg==="ar";
+ document.getElementById("dtitle").innerHTML=L({ar:"تقرير ",en:""})+L(T[pg])+L({ar:"",en:" Report"})+'<small>'+L({ar:"نموذج توضيحي · بيانات افتراضية",en:"Illustrative sample · dummy data"})+'</small>';
+ var qo=[[0,{ar:"الكل",en:"All"}],[1,{ar:"Q1",en:"Q1"}],[2,{ar:"Q2",en:"Q2"}],[3,{ar:"Q3",en:"Q3"}],[4,{ar:"Q4",en:"Q4"}]];
+ document.getElementById("dsl").innerHTML=pg==="con"||pg==="ar"?"":'<span>'+L({ar:"الفترة",en:"Period"})+'</span>'+chips(qo,q,"q");
+ document.getElementById("dview").innerHTML=pg==="rev"?pRev():pg==="con"?pCon():pg==="inv"?pInv():pg==="ar"?"":pVat();
+ document.getElementById("pgs").innerHTML=ks.map(function(k){return '<button type="button" data-p="'+k+'" class="'+(k===pg?"on":"")+'">'+L(T[k])+'</button>'}).join("")+'<small>'+(ks.indexOf(pg)+1)+' / '+ks.length+'</small>';
+}
+document.getElementById("dash").addEventListener("click",function(e){
+ var b=e.target.closest("button");if(!b)return;
+ if(b.hasAttribute("data-p"))pg=b.getAttribute("data-p");
+ else if(b.hasAttribute("data-q"))q=+b.getAttribute("data-q");
+ else if(b.hasAttribute("data-f"))fl=b.getAttribute("data-f");
+ render();
+});
+function set(l){h.lang=l;h.dir=l==="ar"?"rtl":"ltr";document.title=l==="ar"?"رغد الشايع | الملف المهني":"Raghad Alshaye | Portfolio";render()}
+document.getElementById("lb").addEventListener("click",function(){set(h.lang==="ar"?"en":"ar")});
+set(location.hash==="#ar"?"ar":"en");
+})();
+</script>
+<script>
+(function(){
+var h=document.documentElement,f="all",$=function(i){return document.getElementById(i)};
+h.dataset.theme="dark";
+$("tm").onclick=function(){h.dataset.theme=h.dataset.theme==="dark"?"light":"dark"};
+/* name ar, name en, ledger balance, statement balance, bucket, reason ar, reason en */
+var D=[["العميل أ","Customer A",420,420,0],["العميل ب","Customer B",315,290,1,"دفعة لم تُرحّل","Unposted receipt"],["العميل ج","Customer C",260,260,2],["العميل د","Customer D",190,214,3,"فاتورة غير مسجلة","Unrecorded invoice"],["العميل هـ","Customer E",150,150,0],["العميل و","Customer F",98,86,3,"إشعار دائن معلّق","Pending credit note"]];
+var B=[["0–30","0–30"],["31–60","31–60"],["61–90","61–90"],["أكثر من 90","90+"]];
+function draw(){
+var k=h.lang==="ar"?0:1,t=function(a,e){return k?e:a},sum=function(a,i){return a.reduce(function(x,r){return x+r[i]},0)};
+var diff=D.filter(function(r){return r[2]!==r[3]});
+$("xk").innerHTML=[[t("رصيد الدفاتر","Ledger balance"),sum(D,2)+"K"],[t("رصيد الكشوف","Statement balance"),sum(D,3)+"K"],[t("صافي الفرق","Net difference"),(sum(D,2)-sum(D,3))+"K"],[t("نسبة المطابقة","Matched accounts"),Math.round((D.length-diff.length)/D.length*100)+"%"]].map(function(x){return "<div>"+x[0]+"<b>"+x[1]+"</b></div>"}).join("");
+var v=B.map(function(_,i){return sum(D.filter(function(r){return r[4]===i}),2)}),m=Math.max.apply(null,v);
+$("xage").innerHTML=B.map(function(b,i){return '<button type="button" class="ag'+(f===i?" on":"")+'" data-b="'+i+'"><span>'+b[k]+'</span><span><i style="width:'+v[i]/m*100+'%"></i></span><span>'+v[i]+'K</span></button>'}).join("");
+$("xrows").innerHTML=D.filter(function(r){return (f==="all"||r[4]===f)&&(!$("xd").checked||r[2]!==r[3])}).map(function(r){var d=r[2]-r[3];return '<details class="xr"><summary><span>'+r[k]+'</span><span>'+r[2]+'K</span><span class="'+(d?"bad":"ok")+'">'+(d?t("فرق ","Diff ")+Math.abs(d)+"K":t("مطابق ✓","Matched ✓"))+'</span></summary><p>'+t("رصيد الكشف: ","Statement: ")+r[3]+"K · "+t("العمر: ","Age: ")+B[r[4]][k]+t(" يوم"," days")+(d?" · "+t("السبب: ","Reason: ")+r[5+k]:"")+"</p></details>"}).join("")||"<p>"+t("لا توجد نتائج","No results")+"</p>";
+}
+$("xage").onclick=function(e){var b=e.target.closest("[data-b]");if(b){var i=+b.dataset.b;f=f===i?"all":i;draw()}};
+$("xd").onchange=draw;
+new MutationObserver(draw).observe(h,{attributes:true,attributeFilter:["lang"]});
+draw();
+addEventListener("scroll",function(){$("bar").style.width=scrollY/(h.scrollHeight-innerHeight)*100+"%"},{passive:true});
+if("IntersectionObserver" in window){var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");o.unobserve(e.target)}})});document.querySelectorAll("section>*").forEach(function(el){el.classList.add("rv");o.observe(el)})}
+})();
+</script>
+</body>
+</html>
